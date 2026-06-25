@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "username": "commander",
+      "password": "hashed_or_plain_password",
+      "clearance": "LEVEL 3"
+    },
+    {
+      "username": "ra",
+      "password": "pass",
+      "clearance": "LEVEL 3"
+    },
+    {
+      "username": "scout",
+      "password": "secured_passkey_101",
+      "clearance": "LEVEL 1"
+    },
+    {
+      "username": "engineer",
+      "password": "matrix_decoder_99",
+      "clearance": "LEVEL 2"
+    },
+    {
+      "username": "rajesh",
+      "password": "cuda13",
+      "clearance": "LEVEL 1"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-102",
+      "description": "Recalibrate life support telemetry matrix.",
+      "clearanceRequired": "LEVEL 3",
+      "expirationTimestamp": 1785945600000
+    }
+  ]
+}

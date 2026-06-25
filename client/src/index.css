@@ -1,0 +1,20 @@
+
+@import "tailwindcss";
+
+
+@theme {
+  --color-background: #0a0b0d;       
+  --color-foreground: #e2e8f0;        
+  --color-nexus-blue: #0284c7;       
+  --color-nexus-green: #16a34a;      
+  --color-nexus-border: #334155;     
+}
+
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: 'Courier New', Courier, monospace;
+  }
+}
